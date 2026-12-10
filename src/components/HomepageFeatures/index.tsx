@@ -36,7 +36,7 @@ const FeatureList: FeatureItem[] = [
   {
     title: (
       <Translate id="homepage.feature.readyForTeam">
-        Is looking for good company
+        Is looking for a good company
       </Translate>
     ),
     imgName: 'cat-job.png',
